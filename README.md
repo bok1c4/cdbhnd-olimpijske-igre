@@ -1,4 +1,10 @@
-# Zadatak - Olimpijske igre
+# cdbhnd-olimpijske-igre
+
+Olympic basketball tournament simulation in plain Node.js, with no packages. A take-home assignment, 2024.
+
+`web` · `Node.js` · [bok1c4.com](https://bok1c4.com/#work)
+
+## Zadatak - Olimpijske igre
 
 - Napisati JavaScript / C# program za simulaciju košarkaškog turnira na Olimpijskim igrama.
 Biće potrebno da simulirate grupnu fazu i eliminacionu fazu turnira.
